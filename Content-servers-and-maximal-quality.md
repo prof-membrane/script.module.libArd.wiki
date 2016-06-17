@@ -1,4 +1,4 @@
-Here is an overview of all the active content servers. The add-on prefers HLS streams and Kodi will select the best suited format. Please let me know, if there are better streams available.
+Here is an overview of all the active content servers. The add-on prefers HLS streams and Kodi will select the best suited format. Please let me know if there are better streams available.
 
 | Hoster | Quality (up tp) | Used by channel (incomplete) |
 | --- | --- | --- |
