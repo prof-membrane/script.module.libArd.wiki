@@ -3,7 +3,7 @@ There are two ways to use this script with another add-on. It is possible to use
 ### Information Scraper
 First of all, please don't use it to poll every page of the website. Mimic the original website/app with it.
 
-You can request every information of website with it. You can call the following public functions:
+You can request every information of the website with it. You can call the following public functions:
 
 `getNew() - returns the 50 latest videos`
 
